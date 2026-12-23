@@ -20,7 +20,7 @@ function App(){
 
     return (
         <FeedbackProvider>
-        <Router>
+        <Router basename="/my-react-app">
         <Header/>
         <div className='container'>
             <Routes>
